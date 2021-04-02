@@ -1,6 +1,9 @@
 import pywhatkit
+import credentials
 
-PHONE_NUMBER = "+91 94351 85525"
-MESSAGE = "Hello World"
+PHONE_NUMBER = credentials.PHONE_NUMBER
+MESSAGE = credentials.MESSAGE
+MINUTE = credentials.MINUTE
+HOUR = credentials.HOUR
 
-pywhatkit.sendwhatmsg(PHONE_NUMBER, MESSAGE, 11, 10)
+pywhatkit.sendwhatmsg(PHONE_NUMBER, MESSAGE, HOUR, MINUTE)
